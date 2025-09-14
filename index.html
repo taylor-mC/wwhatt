@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقهى النهر الهادئ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- بوت الدردشة -->
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <i class="fas fa-robot"></i>
+            <h3>مساعد المقهى</h3>
+            <button class="close-chatbot"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages">
+            <div class="chatbot-message bot">
+                <p>مرحباً! أنا مساعد المقهى الرقمي. كيف يمكنني مساعدتك اليوم؟</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chat-input" placeholder="اكتب رسالتك...">
+            <button id="send-message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    
+    <div class="chatbot-toggle">
+        <i class="fas fa-comments"></i>
+        <span>دردشة</span>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <h1>مقهى النهر</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li class="dropdown">
+                        <a href="#menu">القائمة <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#menu">القهوة</a>
+                            <a href="#menu">الشاي</a>
+                            <a href="#menu">المعجنات</a>
+                            <a href="#menu">الوجبات الخفيفة</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#services">خدماتنا <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#accounting">خدمات المحاسبة</a>
+                            <a href="#events">حجوزات ومناسبات</a>
+                            <a href="#delivery">التوصيل</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#pages">صفحات <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#blog">المدونة</a>
+                            <a href="#gallery">معرض الصور</a>
+                            <a href="#careers">وظائف</a>
+                            <a href="#faq">الأسئلة الشائعة</a>
+                        </div>
+                    </li>
+                    <li><a href="#about">عن المقهى</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="hero">
+                <h2>أهلاً بك في مقهى النهر الهادئ</h2>
+                <p>مكان مثالي للاسترخاء وتناول القهوة والشاي المميز</p>
+                <button class="btn">اطلب الآن</button>
+            </section>
+
+            <section id="menu" class="menu">
+                <div class="section-header">
+                    <h2>قمنا بتحديد أفضل أنواع القهوة والشاي لك</h2>
+                    <p>استمتع بأفضل الخيارات من قهوة وشاي ومعجنات طازجة</p>
+                </div>
+                <div class="menu-categories">
+                    <button class="category-btn active" data-category="coffee">قهوة</button>
+                    <button class="category-btn" data-category="tea">شاي</button>
+                    <button class="category-btn" data-category="cocktails">كوكتيلات <i class="fas fa-cocktail"></i></button>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item" data-category="coffee">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="قهوة عربية">
+                        <h3>القهوة العربية</h3>
+                        <p>قهوة تقليدية بطعم لا يقاوم</p>
+                        <span class="price">15 ريال</span>
+                    </div>
+                    <div class="menu-item" data-category="coffee">
+                        <img src="https://images.unsplash.com/photo-1558642452-9d1ad640e313?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="إسبريسو">
+                        <h3>إسبريسو</h3>
+                        <p>قهوة قوية ومركزة</p>
+                        <span class="price">12 ريال</span>
+                    </div>
+                    <div class="menu-item" data-category="tea">
+                        <img src="https://images.unsplash.com/photo-1544027739-7710c9c5f017?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="شاي أخضر">
+                        <h3>الشاي الأخضر</h3>
+                        <p>شاي أخضر منزلي الطبخ</p>
+                        <span class="price">10 ريال</span>
+                    </div>
+
+                    <div class="menu-item" data-category="cocktails">
+                        <img src="https://images.unsplash.com/photo-1569427020620-449d6bb4b696?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="كوكتيل استوائي">
+                        <h3>كوكتيل استوائي</h3>
+                        <p>خليط فواكه استوائية مع شراب السكر</p>
+                        <span class="price">25 ريال</span>
+                    </div>
+                    <div class="menu-item" data-category="cocktails">
+                        <img src="https://images.unsplash.com/photo-1502927338685-0a068d56a6cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="كوكتيل برتقالي">
+                        <h3>كوكتيل برتقالي</h3>
+                        <p>عصير البرتقال مع شراب التمر الهندي</p>
+                        <span class="price">22 ريال</span>
+                    </div>
+                    <div class="menu-item" data-category="cocktails">
+                        <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="كوكتيل العنب">
+                        <h3>كوكتيل العنب</h3>
+                        <p>عصير العنب مع نكهة اللافندر</p>
+                        <span class="price">20 ريال</span>
+                    </div>
+                    <div class="menu-item" data-category="cocktails">
+                        <img src="https://images.unsplash.com/photo-1568807583508-85c8a93a4473?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="كوكتيل الورد">
+                        <h3>كوكتيل الورد</h3>
+                        <p>عصير الورد مع شراب الورد وزهرة البرتقال</p>
+                        <span class="price">28 ريال</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="dark-theme">
+                <div class="section-header">
+                    <h2>كوكتيلات مميزة</h2>
+                    <p>استموع بأفضل المشروبات في جو مريح وهادئ</p>
+                </div>
+                <div class="dark-content">
+                    <div class="dark-intro">
+                        <p>بعد حلول الظلام، يتحول مقهى النهر إلى وجهتك المثالية للاسترخاء وتذوق كوكتيلاتنا الفريدة. نحن نقدم تشكيلة واسعة من المشروبات الكحولية وغير الكحولية المصنوعة بعناية فائقة من مكونات طبيعية.</p>
+                        <p>فريقنا من الخبراء في صناعة الكوكتيلات يضمن لك تجربة لا تُنسى مع كل رشفه. سواء كنت تبحث عن مشروب للاسترخاء بعد يوم طويل أو تود الاحتفال مناسبة خاصة، لدينا الكوكتيل المثالي لك.</p>
+                    </div>
+                    <div class="dark-features">
+                        <div class="dark-feature">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <h3>كوكتيلات كلاسيكية</h3>
+                            <p>استمتع بأشهر الكوكتيلات الكلاسيكية مثل مارجريتا ومojito مع لمسة عربية فريدة.</p>
+                        </div>
+                        <div class="dark-feature">
+                            <i class="fas fa-cocktail"></i>
+                            <h3>كوكتيلات مبتكرة</h3>
+                            <p>كوكتيلاتنا المبتكرة تجمع بين النكهات الشرقية والغربية لتقدم لك تجربة فريدة.</p>
+                        </div>
+                        <div class="dark-feature">
+                            <i class="fas fa-glass-cheers"></i>
+                            <h3>مشروبات غير كحولية</h3>
+                            <p>تشكيلة واسعة من المشروبات غير الكحولية الطبيعية والمصنوعة يدوياً.</p>
+                        </div>
+                    </div>
+                    <div class="dark-gallery">
+                        <h3>صور من تجربتنا الليلية</h3>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="https://picsum.photos/seed/dark1/300/200.jpg" alt="جو المقهى ليلاً">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://picsum.photos/seed/dark2/300/200.jpg" alt="كوكتيلات فاخرة">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://picsum.photos/seed/dark3/300/200.jpg" alt="أجواء المقهى">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://picsum.photos/seed/dark4/300/200.jpg" alt="تجربة الكوكتيلات">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="services" class="services">
+                <div class="section-header">
+                    <h2>خدماتنا</h2>
+                    <p>نقدم لك أكثر من مجرد مقهى</p>
+                </div>
+                <div class="services-container">
+                    <div class="service-card" id="accounting">
+                        <div class="service-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>خدمات المحاسبة</h3>
+                        <p>نقدم خدمات محاسبة احترافية للأعمال الصغيرة والمتوسطة، مع استشارات مالية متخصصة</p>
+                        <ul class="service-features">
+                            <li>إعداد القوائم المالية</li>
+                            <li>حسابات دورية</li>
+                            <li>استشارات ضريبية</li>
+                            <li>إدارة الرواتب</li>
+                        </ul>
+                        <a href="#contact" class="btn">اطلب الاستشارة</a>
+                    </div>
+                    
+                    <div class="service-card" id="events">
+                        <div class="service-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>حجوزات ومناسبات</h3>
+                        <p>نوفر مساحات متنوعة لتنظيم مناسباتك الخاصة مع قائمة طعام مخصصة</p>
+                        <ul class="service-features">
+                            <li>اجتماعات عمل</li>
+                            <li>مناسبات خاصة</li>
+                            <li>فعاليات ثقافية</li>
+                            <li>ورش عمل</li>
+                        </ul>
+                        <a href="#contact" class="btn">احجز الآن</a>
+                    </div>
+                    
+                    <div class="service-card" id="delivery">
+                        <div class="service-icon">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <h3>التوصيل</h3>
+                        <p>استمتع بمنتجاتنا المميزة في أي مكان مع خدمة التوصيل السريع</p>
+                        <ul class="service-features">
+                            <li>توصيل سريع</li>
+                            <li>طلبات جماعية</li>
+                            <li>توصيل للشركات</li>
+                            <li>تطبيق للطلبات</li>
+                        </ul>
+                        <a href="#contact" class="btn">اطلب التوصيل</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about">
+                <h2>عن المقهى</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://picsum.photos/seed/cafe1/400/300.jpg" alt="مقهى النهر الهادئ">
+                    </div>
+                    <div class="about-text">
+                        <p>مقهى النهر الهادئ هو وجهتك المفضلة لتناول القهوة والشاي المميز في وسط المدينة. تأسسنا عام 2020 وهدفنا هو توفير تجربة استثنائية لضيوفنا.</p>
+                        <p>نحن نستخدم أفضل حبوب القهوة المستوردة ونحن فخورون بكوننا أحد المقاهي القليلة التي تحضر القهوة يدوياً.</p>
+                        <p>جو المقهى مريح وهادئ، ويمكنك الاستمتاع بوقتك بينما تتمتع بأفضل أنواع المشروبات والوجبات الخفيفة.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <h2>تواصل معنا</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>شارع الملك فهد، حي النخيل، الرياض</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <p>920001234</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <p>السبت - الخميس: 7 صباحاً - 11 مساءً</p>
+                            <p>الجمعة: 4 مساءً - 11 مساءً</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <input type="text" placeholder="الاسم" required>
+                            <input type="email" placeholder="البريد الإلكتروني" required>
+                            <textarea placeholder="رسالتك" required></textarea>
+                            <button type="submit" class="btn">إرسال</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="programming" class="programming">
+                <div class="section-header">
+                    <h2>برمجو</h2>
+                    <p>خدمات البرمجة والتطوير المتكامل</p>
+                </div>
+                <div class="programming-content">
+                    <div class="programming-intro">
+                        <p>نحن لا نقدم فقط القهوة الممتازة، بل نقدم أيضاً حلول البرمجة المتقدمة لتلبية احتياجاتك التقنية. فريقنا من المطورين المحترفين جاهز لمساعدتك في تحقيق أهدافك الرقمية.</p>
+                    </div>
+                    <div class="programming-services">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3>تطوير المواقع</h3>
+                            <p>نقوم بتصميم وتطوير مواقع ويب عالية الجودة باستخدام أحدث التقنيات والأطر البرمجية.</p>
+                            <ul class="service-features">
+                                <li>تصميم سريع الاستجابة</li>
+                                <li>محركات محسنة (SEO)</li>
+                                <دعم متعدد الأجهزة</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>تطبيقات الموبايل</h3>
+                            <p>نطور تطبيقات جوال احترافية لنظامي iOS وAndroid مع واجهات مستخدم جذابة وسهلة الاستخدام.</p>
+                            <ul class="service-features">
+                                <li>تطبيقات أصلية (Native)</li>
+                                <li>تطبيقات هجينة (Hybrid)</li>
+                                <li>تجربة مستخدم ممتازة</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>قواعد البيانات</h3>
+                            <p>نقوم بتصميم وإدارة قواعد بيانات فعالة وآمنة لتخزين بياناتك ومعالجتها بكفاءة عالية.</p>
+                            <ul class="service-features">
+                                <li>تصميم هيكل البيانات</li>
+                                <li>تحسين الأداء</li>
+                                <li>ضمان الأمان والاستمرارية</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="programming-contact">
+                        <h3>هل تحتاج إلى حلول برمجية؟</h3>
+                        <p>تواصل معنا اليوم لنبدأ في تحقيق رؤيتك الرقمية</p>
+                        <a href="#contact" class="btn">تواصل معنا</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <h3>مقهى النهر</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#menu">القائمة</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#about">عن المقهى</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="social-media">
+                    <h4>تابعنا</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-snapchat"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2023 - مقهى النهر الهادئ</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
